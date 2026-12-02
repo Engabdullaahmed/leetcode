@@ -58,6 +58,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0022-generate-parentheses](https://github.com/Engabdullaahmed/leetcode/tree/main/0022-generate-parentheses/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Engabdullaahmed/leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0058-length-of-last-word](https://github.com/Engabdullaahmed/leetcode/tree/main/0058-length-of-last-word/) | Easy |
+| [0079-word-search](https://github.com/Engabdullaahmed/leetcode/tree/main/0079-word-search/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/Engabdullaahmed/leetcode/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/Engabdullaahmed/leetcode/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0784-letter-case-permutation](https://github.com/Engabdullaahmed/leetcode/tree/main/0784-letter-case-permutation/) | Medium |
@@ -123,6 +124,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0046-permutations](https://github.com/Engabdullaahmed/leetcode/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/Engabdullaahmed/leetcode/tree/main/0047-permutations-ii/) | Medium |
 | [0077-combinations](https://github.com/Engabdullaahmed/leetcode/tree/main/0077-combinations/) | Medium |
+| [0079-word-search](https://github.com/Engabdullaahmed/leetcode/tree/main/0079-word-search/) | Medium |
 | [0090-subsets-ii](https://github.com/Engabdullaahmed/leetcode/tree/main/0090-subsets-ii/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/Engabdullaahmed/leetcode/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/Engabdullaahmed/leetcode/tree/main/0131-palindrome-partitioning/) | Medium |
@@ -138,6 +140,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0040-combination-sum-ii](https://github.com/Engabdullaahmed/leetcode/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/Engabdullaahmed/leetcode/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/Engabdullaahmed/leetcode/tree/main/0047-permutations-ii/) | Medium |
+| [0079-word-search](https://github.com/Engabdullaahmed/leetcode/tree/main/0079-word-search/) | Medium |
 | [0090-subsets-ii](https://github.com/Engabdullaahmed/leetcode/tree/main/0090-subsets-ii/) | Medium |
 | [0216-combination-sum-iii](https://github.com/Engabdullaahmed/leetcode/tree/main/0216-combination-sum-iii/) | Medium |
 | [0473-matchsticks-to-square](https://github.com/Engabdullaahmed/leetcode/tree/main/0473-matchsticks-to-square/) | Medium |
@@ -168,6 +171,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/Engabdullaahmed/leetcode/tree/main/0079-word-search/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/Engabdullaahmed/leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -225,6 +229,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/Engabdullaahmed/leetcode/tree/main/0079-word-search/) | Medium |
 | [0094-binary-tree-inorder-traversal](https://github.com/Engabdullaahmed/leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
