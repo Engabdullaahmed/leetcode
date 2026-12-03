@@ -230,6 +230,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0145-binary-tree-postorder-traversal](https://github.com/Engabdullaahmed/leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/Engabdullaahmed/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -243,6 +244,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0145-binary-tree-postorder-traversal](https://github.com/Engabdullaahmed/leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/Engabdullaahmed/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -256,6 +258,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0145-binary-tree-postorder-traversal](https://github.com/Engabdullaahmed/leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/Engabdullaahmed/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -265,6 +268,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0111-minimum-depth-of-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/Engabdullaahmed/leetcode/tree/main/0112-path-sum/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/Engabdullaahmed/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
