@@ -18,7 +18,7 @@ public:
         int depth = 0  ;
         auto[a,b] = recur(root,root,x,y,depth);
         auto[a2,b2] = recur(root,root,y,x,depth);
-        if(a!=a2 && b == b2 && b != -1 && b2 != -1)
+        if(a!=a2 && b == b2 && b != -1)
         {
             return true;
         }else {
