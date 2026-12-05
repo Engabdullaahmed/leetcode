@@ -144,6 +144,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0090-subsets-ii](https://github.com/Engabdullaahmed/leetcode/tree/main/0090-subsets-ii/) | Medium |
 | [0216-combination-sum-iii](https://github.com/Engabdullaahmed/leetcode/tree/main/0216-combination-sum-iii/) | Medium |
 | [0473-matchsticks-to-square](https://github.com/Engabdullaahmed/leetcode/tree/main/0473-matchsticks-to-square/) | Medium |
+| [0496-next-greater-element-i](https://github.com/Engabdullaahmed/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0641-design-circular-deque](https://github.com/Engabdullaahmed/leetcode/tree/main/0641-design-circular-deque/) | Medium |
 | [0682-baseball-game](https://github.com/Engabdullaahmed/leetcode/tree/main/0682-baseball-game/) | Easy |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Engabdullaahmed/leetcode/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
@@ -154,6 +155,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Engabdullaahmed/leetcode/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0432-all-oone-data-structure](https://github.com/Engabdullaahmed/leetcode/tree/main/0432-all-oone-data-structure/) | Hard |
+| [0496-next-greater-element-i](https://github.com/Engabdullaahmed/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -183,6 +185,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0145-binary-tree-postorder-traversal](https://github.com/Engabdullaahmed/leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0225-implement-stack-using-queues](https://github.com/Engabdullaahmed/leetcode/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/Engabdullaahmed/leetcode/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0496-next-greater-element-i](https://github.com/Engabdullaahmed/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0682-baseball-game](https://github.com/Engabdullaahmed/leetcode/tree/main/0682-baseball-game/) | Easy |
 | [0735-asteroid-collision](https://github.com/Engabdullaahmed/leetcode/tree/main/0735-asteroid-collision/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Engabdullaahmed/leetcode/tree/main/0844-backspace-string-compare/) | Easy |
@@ -278,4 +281,8 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Engabdullaahmed/leetcode/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0496-next-greater-element-i](https://github.com/Engabdullaahmed/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 <!---LeetCode Topics End-->
