@@ -239,6 +239,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/Engabdullaahmed/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/Engabdullaahmed/leetcode/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/Engabdullaahmed/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
@@ -259,6 +260,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/Engabdullaahmed/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/Engabdullaahmed/leetcode/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/Engabdullaahmed/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -279,6 +281,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/Engabdullaahmed/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/Engabdullaahmed/leetcode/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/Engabdullaahmed/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
@@ -294,6 +297,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0112-path-sum](https://github.com/Engabdullaahmed/leetcode/tree/main/0112-path-sum/) | Easy |
 | [0226-invert-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/Engabdullaahmed/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/Engabdullaahmed/leetcode/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## DP on Trees
