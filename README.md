@@ -69,6 +69,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Engabdullaahmed/leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0572-subtree-of-another-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 ## Z Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -240,6 +241,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/Engabdullaahmed/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0572-subtree-of-another-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/Engabdullaahmed/leetcode/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/Engabdullaahmed/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
@@ -262,6 +264,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/Engabdullaahmed/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0572-subtree-of-another-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/Engabdullaahmed/leetcode/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/Engabdullaahmed/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
@@ -284,6 +287,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/Engabdullaahmed/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0572-subtree-of-another-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/Engabdullaahmed/leetcode/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/Engabdullaahmed/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
@@ -334,4 +338,8 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0572-subtree-of-another-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 <!---LeetCode Topics End-->
