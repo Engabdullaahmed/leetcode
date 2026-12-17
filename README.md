@@ -162,6 +162,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0155-min-stack](https://github.com/Engabdullaahmed/leetcode/tree/main/0155-min-stack/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/Engabdullaahmed/leetcode/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/Engabdullaahmed/leetcode/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0432-all-oone-data-structure](https://github.com/Engabdullaahmed/leetcode/tree/main/0432-all-oone-data-structure/) | Hard |
@@ -186,6 +187,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0094-binary-tree-inorder-traversal](https://github.com/Engabdullaahmed/leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Engabdullaahmed/leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Engabdullaahmed/leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0155-min-stack](https://github.com/Engabdullaahmed/leetcode/tree/main/0155-min-stack/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/Engabdullaahmed/leetcode/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/Engabdullaahmed/leetcode/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Engabdullaahmed/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
