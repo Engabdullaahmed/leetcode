@@ -1,4 +1,4 @@
-# LeetCode DSA Practice
+# LeetCode DSA and Algorithm Practice
 
 This repository contains my solutions to LeetCode problems as I improve my Data Structures and Algorithms skills.
 
