@@ -11,25 +11,16 @@
  */
 class Solution {
 public:
+// iterative solution 
     TreeNode* searchBST(TreeNode* root, int val) {
-        return recur(root,val);
-    }
-    TreeNode*recur(TreeNode* root,int val)
-    {
-        if(!root)
-        {
-            return nullptr ;
+        TreeNode* curr = root;
+        while (curr != nullptr && curr->val != val) {
+            if (val < curr->val) {
+                curr = curr->left;
+            } else if (val > curr->val) {
+                curr = curr->right;
+            }
         }
-        if(val < root->val)
-        {
-            return recur(root->left,val);
-        }
-        if(val > root->val)
-        {
-            
-            return recur(root->right,val);
-        }   
-            return root ;
-        
+        return curr;
     }
 };
