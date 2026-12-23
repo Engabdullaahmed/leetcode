@@ -1,61 +1,55 @@
 class MinStack {
     private:
-    stack<pair<int, int>> st;
-    int val;
+    stack<pair<int,int>>min_st ;
+    stack<int>st ;
 
     public:
     MinStack() {
-        val = INT_MAX;
     }
     void push(int value) {
-       
-        if(val == INT_MAX)
+    st.push(value);
+      if(min_st.empty())
+      {
+        min_st.push({value,1});
+        
+      }
+      else {
+       auto z = min_st.top().first;
+        if(value>z)
         {
-            val = value ;
-            st.push({value,value});
+        min_st.top().second++;
+        }else {
+        min_st.push({value,1});
         }
-        else {
-            if(value < val)
-            {
-                val = value;
-                st.push({value,value});
-            }
-            else {
-                st.push({value,val});
-            }
-        }
+      }
     }
     
     void pop() {
-        
-       if (!st.empty()) {
+      if(!min_st.empty())
+      {
         st.pop();
-        if (!st.empty()) {
-            auto z = st.top();
-            val = z.second;
-        } else {
-            val = INT_MAX;
+        min_st.top().second--;
+        if(min_st.top().second == 0 )
+        {
+            min_st.pop();
         }
-        }else {
-            val = INT_MAX;
-        }
+      }
     }
     
     int top() {
 
         if(!st.empty())
         {
-            auto z = st.top();
-            return z.first;
+            return st.top();
         }
         return 0;
     }
     
     int getMin() {
-        if(!st.empty())
+        if(!min_st.empty())
         {
-        auto z = st.top();
-        return z.second;
+        auto z = min_st.top();
+        return z.first;
         }
         return 0;
     } 
