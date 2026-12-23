@@ -49,6 +49,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Engabdullaahmed/leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0086-partition-list](https://github.com/Engabdullaahmed/leetcode/tree/main/0086-partition-list/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Engabdullaahmed/leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/Engabdullaahmed/leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## String
@@ -89,6 +90,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0002-add-two-numbers](https://github.com/Engabdullaahmed/leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/Engabdullaahmed/leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0025-reverse-nodes-in-k-group](https://github.com/Engabdullaahmed/leetcode/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
+| [0086-partition-list](https://github.com/Engabdullaahmed/leetcode/tree/main/0086-partition-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/Engabdullaahmed/leetcode/tree/main/0206-reverse-linked-list/) | Easy |
 | [0432-all-oone-data-structure](https://github.com/Engabdullaahmed/leetcode/tree/main/0432-all-oone-data-structure/) | Hard |
 | [0641-design-circular-deque](https://github.com/Engabdullaahmed/leetcode/tree/main/0641-design-circular-deque/) | Medium |
