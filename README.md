@@ -175,6 +175,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0232-implement-queue-using-stacks](https://github.com/Engabdullaahmed/leetcode/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0432-all-oone-data-structure](https://github.com/Engabdullaahmed/leetcode/tree/main/0432-all-oone-data-structure/) | Hard |
 | [0641-design-circular-deque](https://github.com/Engabdullaahmed/leetcode/tree/main/0641-design-circular-deque/) | Medium |
+| [0901-online-stock-span](https://github.com/Engabdullaahmed/leetcode/tree/main/0901-online-stock-span/) | Medium |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -207,6 +208,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0844-backspace-string-compare](https://github.com/Engabdullaahmed/leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [0853-car-fleet](https://github.com/Engabdullaahmed/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [0856-score-of-parentheses](https://github.com/Engabdullaahmed/leetcode/tree/main/0856-score-of-parentheses/) | Medium |
+| [0901-online-stock-span](https://github.com/Engabdullaahmed/leetcode/tree/main/0901-online-stock-span/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Engabdullaahmed/leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -344,6 +346,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0496-next-greater-element-i](https://github.com/Engabdullaahmed/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0739-daily-temperatures](https://github.com/Engabdullaahmed/leetcode/tree/main/0739-daily-temperatures/) | Medium |
 | [0853-car-fleet](https://github.com/Engabdullaahmed/leetcode/tree/main/0853-car-fleet/) | Medium |
+| [0901-online-stock-span](https://github.com/Engabdullaahmed/leetcode/tree/main/0901-online-stock-span/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -368,4 +371,8 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0901-online-stock-span](https://github.com/Engabdullaahmed/leetcode/tree/main/0901-online-stock-span/) | Medium |
 <!---LeetCode Topics End-->
