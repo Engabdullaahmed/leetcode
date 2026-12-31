@@ -64,6 +64,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0079-word-search](https://github.com/Engabdullaahmed/leetcode/tree/main/0079-word-search/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/Engabdullaahmed/leetcode/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/Engabdullaahmed/leetcode/tree/main/0131-palindrome-partitioning/) | Medium |
+| [0394-decode-string](https://github.com/Engabdullaahmed/leetcode/tree/main/0394-decode-string/) | Medium |
 | [0784-letter-case-permutation](https://github.com/Engabdullaahmed/leetcode/tree/main/0784-letter-case-permutation/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Engabdullaahmed/leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [0856-score-of-parentheses](https://github.com/Engabdullaahmed/leetcode/tree/main/0856-score-of-parentheses/) | Medium |
@@ -104,6 +105,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0025-reverse-nodes-in-k-group](https://github.com/Engabdullaahmed/leetcode/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0206-reverse-linked-list](https://github.com/Engabdullaahmed/leetcode/tree/main/0206-reverse-linked-list/) | Easy |
 | [0231-power-of-two](https://github.com/Engabdullaahmed/leetcode/tree/main/0231-power-of-two/) | Easy |
+| [0394-decode-string](https://github.com/Engabdullaahmed/leetcode/tree/main/0394-decode-string/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -204,6 +206,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0155-min-stack](https://github.com/Engabdullaahmed/leetcode/tree/main/0155-min-stack/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/Engabdullaahmed/leetcode/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/Engabdullaahmed/leetcode/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0394-decode-string](https://github.com/Engabdullaahmed/leetcode/tree/main/0394-decode-string/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Engabdullaahmed/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Engabdullaahmed/leetcode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0682-baseball-game](https://github.com/Engabdullaahmed/leetcode/tree/main/0682-baseball-game/) | Easy |
