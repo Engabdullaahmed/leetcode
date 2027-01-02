@@ -275,6 +275,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0617-merge-two-binary-trees](https://github.com/Engabdullaahmed/leetcode/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Engabdullaahmed/leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/Engabdullaahmed/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0951-flip-equivalent-binary-trees](https://github.com/Engabdullaahmed/leetcode/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 | [0993-cousins-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
@@ -335,6 +336,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0617-merge-two-binary-trees](https://github.com/Engabdullaahmed/leetcode/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Engabdullaahmed/leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/Engabdullaahmed/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0951-flip-equivalent-binary-trees](https://github.com/Engabdullaahmed/leetcode/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 | [0993-cousins-in-binary-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
@@ -388,6 +390,7 @@ My goal is to consistently solve problems, improve my problem-solving skills, an
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Engabdullaahmed/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Engabdullaahmed/leetcode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Engabdullaahmed/leetcode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/Engabdullaahmed/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
 ## Binary Lifting
 | Problem Name | Difficulty |
